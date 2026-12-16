@@ -18,7 +18,7 @@ mi-cv-interactivo/
 ## Cómo funciona el asistente
 
 - El contenido de `perfil_cv.txt` está incluido en `index.html` y se envía a Gemini como `system_instruction`. Si cambias el perfil, actualiza los dos archivos.
-- Usa `gemini-2.5-flash`. Si Google no lo ofrece para esa clave, prueba con un modelo Flash más reciente.
+- Usa `gemini-2.5-flash`. Si Google no lo ofrece para esa clave, está saturado o tarda demasiado, pasa solo a otro modelo Flash (`gemini-3.5-flash-lite` y siguientes).
 - Si un dato no está en el perfil, lo dice y remite a mi email.
 
 ## Seguridad
