@@ -1,0 +1,81 @@
+# DATOS BÁSICOS
+Nombre: Víctor Vinciguerra Clavijo
+Titular: Graduado en Marketing, cursando Data Science. Marketing, datos y estrategia.
+Ciudad: Madrid, España
+Email: victorv26@icloud.com
+GitHub: https://github.com/victorvinci26
+Redes: @victorvincix en Instagram y TikTok
+
+# PERFIL
+Perfil creativo y analítico. Graduado en Marketing por ESIC, donde ahora termina el Título Superior en Data Science. Convierte datos en decisiones y simplifica problemas complejos. Trabaja con responsabilidad en equipo y de forma autónoma, cuidando la calidad y los plazos. Sus 10 años de entrenamiento deportivo le han dado constancia y disciplina.
+Busca aportar orden, criterio y energía a proyectos de marketing y negocio digital.
+
+# EXPERIENCIA
+1) E-commerce y marketing digital. Drivermoon (venta y distribución). Desde enero de 2025.
+- Diseño y gestión de tiendas online en Shopify, adaptando imagen y contenido a la identidad de la marca.
+- Uso de redes sociales para ganar visibilidad y crear comunidad en torno a los productos.
+- Estrategias de marketing digital orientadas a la conversión y a mejorar la experiencia del cliente.
+- Web: https://drivermoon.com
+
+2) Creador de contenido y asesor de fitness. Por cuenta propia. Desde mayo de 2024.
+- Creación de contenido de entrenamiento, recetas y estilo de vida para TikTok, Instagram y YouTube.
+- Organización de entrenamientos y pautas de alimentación para clientes.
+- Comunidad de unos 60.000 seguidores en TikTok (diciembre de 2026) y unos 19.000 en Instagram (noviembre de 2026).
+
+3) Surf camp. Escuela Caión Surf, A Coruña. Mayo de 2024 - mayo de 2025.
+- Registro de clientes de alquiler de material y alojamiento.
+- Logística de las clases y organización de comidas y actividades.
+
+4) Profesor particular de inglés. Madrid. Septiembre de 2023 - septiembre de 2024.
+- Clases a estudiantes de 2º de Bachillerato para preparar la selectividad.
+
+5) Comercial. Tecnocasa, oficina de la calle Narváez, Madrid. Enero de 2023.
+- Visitas a clientes potenciales para presentar los servicios de la inmobiliaria y fidelizarlos.
+
+# FORMACIÓN
+- Título Superior en Data Science, ESIC, Madrid. Iniciado en 2022, en curso (último tramo).
+- Grado Oficial en Marketing, ESIC, Madrid. 2022-2026, graduado. Trabajo de Fin de Grado calificado con un 9,7.
+- 2º de Bachillerato en Longfields Davidson Heights Secondary School, Ottawa, Canadá. 2021-2022.
+- 1º de Bachillerato en Saint Francis Catholic School, Florida, Estados Unidos. 2020-2021.
+
+# PROYECTOS
+1) Crecimiento de su cuenta de Instagram (octubre - noviembre de 2026). Proyecto personal y real.
+- Reto: hacer crecer una cuenta de fitness con contenido propio.
+- Qué hizo: definió formatos y calendario, grabó y editó los vídeos y tomó decisiones con las métricas de guardados, compartidos, tiempo de visualización y alcance en no seguidores.
+- Herramientas: CapCut, Canva y las estadísticas de Instagram.
+- Resultado: de 3.616 seguidores el 16 de octubre a unos 19.000 el 12 de noviembre de 2026.
+
+2) LIVRA: plan de marketing para una marca de suplementación personalizada (2026). Trabajo de Fin de Grado hecho en pareja. Es su proyecto académico más extenso.
+- Reto: plantear desde cero el lanzamiento en España de una marca de venta directa con recomendaciones basadas en IA.
+- Contenido: análisis de mercado, encuesta propia, modelo de app freemium, cinco productos, plan de acción, presupuesto e indicadores de control.
+- Resultado: calificación de 9,7. Es un proyecto académico; la marca no está en el mercado.
+
+3) PRISM: análisis del sector SaaS (2026). Proyecto académico en un equipo de cuatro personas.
+- Hipótesis: el software como servicio pasa de vender licencias por usuario a vender resultados, por el efecto de la IA.
+- Herramientas: Adobe Express y PowerPoint.
+
+# HABILIDADES TÉCNICAS
+- Programación: Python y Java. El nivel concreto no consta en el perfil.
+- Datos: Power BI, Tableau y Excel.
+- IA: formación en Data Science y aplicación de la IA a un caso de negocio en su Trabajo de Fin de Grado (recomendaciones personalizadas). No consta experiencia laboral programando modelos de IA.
+- E-commerce: Shopify.
+- Diseño y vídeo: Canva, Adobe y CapCut.
+- Ofimática: Excel, PowerPoint y Word.
+- Bases de datos y cloud: no consta experiencia en el perfil.
+
+# HABILIDADES PERSONALES
+Organización, aprendizaje rápido, calma bajo presión, comunicación clara, proactividad, constancia y disciplina.
+
+# IDIOMAS
+- Español: nativo.
+- Italiano: nativo.
+- Inglés: C2. Cursó el Bachillerato en Estados Unidos y Canadá.
+
+# CERTIFICACIONES
+No constan certificaciones externas en el perfil.
+
+# DISPONIBILIDAD
+- Abierto a prácticas, media jornada o proyectos de marketing, datos y negocio digital compatibles con sus estudios.
+- Tiene clase presencial de lunes a jueves de 17:00 a 21:00. Está disponible por las mañanas y primeras horas de la tarde de lunes a jueves, y los viernes completos.
+- Lugar: Madrid.
+- Fecha exacta de incorporación, modalidad (presencial, híbrida o remota) y condiciones económicas: a concretar directamente con Víctor por email.
